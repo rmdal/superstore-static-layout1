@@ -1,0 +1,73 @@
+---
+title: "Superstore"
+format:
+  dashboard:
+    logo: super.png
+---
+
+```{python}
+# load dataset, prepare it for display and plot
+
+```
+
+# Sales (`{python} year`)
+
+## Row {height=15%}
+
+```{python}
+#| content: valuebox
+#| title: "Total Sales"
+
+```
+
+```{python}
+#| content: valuebox
+#| title: "Total Profit"
+
+```
+
+## Row {height=35%}
+
+```{python}
+#| title: Sales by State
+#| padding: 0
+
+# sales by state plot
+
+```
+
+```{python}
+#| title: Sales by Segment
+#| padding: 0
+
+# sales by segment plot
+
+```
+
+## Row {height=35%}
+
+```{python}
+#| title: Sales by Category
+#| padding: 0
+
+# sales by category plot
+
+```
+
+```{python}
+#| title: Sales by Sub-Category
+#| padding: 0
+
+# sales by sub-category plot
+
+```
+
+## Row {height=15%}
+
+::: {.card title="Source"}
+
+:::
+
+# Profit (`{python} year`)
+
+**It's Your Turn to Build.**

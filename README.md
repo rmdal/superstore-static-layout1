@@ -1,0 +1,1 @@
+An example of simple Quarto static dashboard (layout 1).
